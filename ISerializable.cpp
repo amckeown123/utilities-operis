@@ -1,11 +1,4 @@
-using namespace std;
-
-#include <iostream>
-#include <list>
-#include <vector>
-#include <string>
-#include <optional>
-#include <functional>
+#include <ISerializable.h>
 
 class ISerializable {
 

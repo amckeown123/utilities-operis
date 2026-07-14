@@ -2,7 +2,6 @@
 #define ISERIALIZABLE_H
 #endif
 
-
 // Base class acting as "Object"
 class ISerializable {
 public:
